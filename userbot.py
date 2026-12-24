@@ -12,7 +12,7 @@ from telethon.errors import FloodWaitError
 
 load_dotenv()
 
-API_ID = int(os.getenv("API_ID", "2040"))
+API_ID = int(os.getenv("API_ID") or "2040")
 API_HASH = os.getenv("API_HASH")
 SESSION_STRING = os.getenv("SESSION_STRING", "")
 
